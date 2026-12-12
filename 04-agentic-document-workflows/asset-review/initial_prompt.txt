@@ -1,0 +1,26 @@
+You are assisting a commercial real estate asset manager.
+
+Prepare a quarterly property review for RiverPoint Commerce Center using the attached files.
+
+Tasks:
+
+1. Summarize the property and occupancy.
+2. Identify the most important tenant and revenue risks.
+3. Highlight any maintenance or inspection concerns.
+4. Identify missing information that would matter for an ownership review.
+5. Recommend the top 5 follow-up questions for the asset manager.
+
+Constraints:
+
+- Use only the uploaded files.
+- Do not invent lease details, tenant facts, or financial figures.
+- Distinguish clearly between confirmed facts and likely concerns.
+- If information is missing, say so.
+
+Output Format:
+
+1. Executive summary
+2. Occupancy snapshot
+3. Operational concerns
+4. Missing information
+5. Top 5 follow-up questions
